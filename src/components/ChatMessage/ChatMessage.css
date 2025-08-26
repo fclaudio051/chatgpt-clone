@@ -1,0 +1,43 @@
+.chat-message-gemine {
+  background-color: #44464d;
+  border-radius: 4px;
+  padding: 12px 16px;
+  margin: 8px 0;
+  max-width: 80%;
+  align-self: flex-start;
+}
+
+.chat-message-center {
+  max-width: 640px;
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px;
+}
+
+.chat-message.gemine .message-text {
+  background-color: #44464d;
+  margin-right: auto;
+}
+
+.chat-message.user .message-text {
+  background-color: #0da37f;
+  margin-left: auto;
+}
+
+.message-text {
+  padding: 12px 16px;
+  border-radius: 8px;
+  max-width: 80%;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+
+  width: auto;
+}
+
+.message {
+  padding-left: 40px;
+  padding-right: 40px;
+}
